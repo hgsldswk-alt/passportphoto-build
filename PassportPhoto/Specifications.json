@@ -1,0 +1,316 @@
+[
+  {
+    "id": "usPaper",
+    "issuer": "us",
+    "channel": "paper",
+    "width": 50.8,
+    "height": 50.8,
+    "revision": 1,
+    "checked": "2026-11-29",
+    "backgrounds": [
+      "original"
+    ],
+    "head": {
+      "min": 0.4921259842519685,
+      "max": 0.6889763779527559
+    },
+    "sources": [
+      {
+        "name": "U.S. Department of State · Passport Photos",
+        "url": "https://travel.state.gov/en/passports/apply/help/photos.html"
+      }
+    ]
+  },
+  {
+    "id": "usOriginal",
+    "issuer": "us",
+    "channel": "renewal",
+    "width": 50.8,
+    "height": 50.8,
+    "revision": 1,
+    "checked": "2026-11-29",
+    "backgrounds": [
+      "original"
+    ],
+    "originalOnly": true,
+    "minKB": 54,
+    "maxKB": 10000,
+    "formats": [
+      "public.jpeg",
+      "public.png",
+      "public.heic",
+      "public.heif"
+    ],
+    "sources": [
+      {
+        "name": "U.S. Department of State · Online Renewal Photo",
+        "url": "https://travel.state.gov/en/passports/renew-replace/online/upload-digital-photo.html"
+      },
+      {
+        "name": "U.S. Department of State · Passport Photos",
+        "url": "https://travel.state.gov/en/passports/apply/help/photos.html"
+      }
+    ]
+  },
+  {
+    "id": "usVisa",
+    "issuer": "us",
+    "channel": "visa",
+    "width": 50.8,
+    "height": 50.8,
+    "revision": 1,
+    "checked": "2026-11-29",
+    "backgrounds": [
+      "original"
+    ],
+    "head": {
+      "min": 0.5,
+      "max": 0.69
+    },
+    "eyeFromBottom": {
+      "min": 0.56,
+      "max": 0.69
+    },
+    "maxKB": 240,
+    "formats": [
+      "public.jpeg"
+    ],
+    "compressionRatio": 20,
+    "sources": [
+      {
+        "name": "U.S. Department of State · Visa Photos",
+        "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos.html"
+      },
+      {
+        "name": "U.S. Department of State · Composition Template",
+        "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos/photo-composition-template.html"
+      },
+      {
+        "name": "U.S. Department of State · Digital Image Requirements",
+        "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos/digital-image-requirements.html"
+      }
+    ]
+  },
+  {
+    "id": "jpPassport",
+    "issuer": "jp",
+    "channel": "paper",
+    "width": 35,
+    "height": 45,
+    "revision": 1,
+    "checked": "2026-11-29",
+    "backgrounds": [
+      "original"
+    ],
+    "head": {
+      "min": 0.7111111111111111,
+      "max": 0.8
+    },
+    "topMM": {
+      "min": 2,
+      "max": 6
+    },
+    "sources": [
+      {
+        "name": "外務省 · パスポート申請用写真の規格",
+        "url": "https://www.mofa.go.jp/mofaj/toko/passport/ic_photo.html",
+        "published": "2025-03-03"
+      },
+      {
+        "name": "外務省 · オンライン申請写真",
+        "url": "https://www.mofa.go.jp/mofaj/toko/passport/page24_002222.html",
+        "published": "2026-08-28"
+      }
+    ]
+  },
+  {
+    "id": "jpMyna",
+    "issuer": "jp",
+    "channel": "myna",
+    "width": 35,
+    "height": 45,
+    "revision": 1,
+    "checked": "2026-11-29",
+    "backgrounds": [
+      "original"
+    ],
+    "head": {
+      "min": 0.7111111111111111,
+      "max": 0.8
+    },
+    "topMM": {
+      "min": 2,
+      "max": 6
+    },
+    "sources": [
+      {
+        "name": "外務省 · パスポート申請用写真の規格",
+        "url": "https://www.mofa.go.jp/mofaj/toko/passport/ic_photo.html",
+        "published": "2025-03-03"
+      },
+      {
+        "name": "外務省 · オンライン申請写真",
+        "url": "https://www.mofa.go.jp/mofaj/toko/passport/page24_002222.html",
+        "published": "2026-08-28"
+      }
+    ],
+    "maxKB": 600,
+    "formats": [
+      "public.jpeg"
+    ]
+  },
+  {
+    "id": "jpORR",
+    "issuer": "jp",
+    "channel": "orr",
+    "width": 35,
+    "height": 45,
+    "revision": 1,
+    "checked": "2026-11-29",
+    "backgrounds": [
+      "original"
+    ],
+    "head": {
+      "min": 0.7111111111111111,
+      "max": 0.8
+    },
+    "topMM": {
+      "min": 2,
+      "max": 6
+    },
+    "sources": [
+      {
+        "name": "外務省 · パスポート申請用写真の規格",
+        "url": "https://www.mofa.go.jp/mofaj/toko/passport/ic_photo.html",
+        "published": "2025-03-03"
+      },
+      {
+        "name": "外務省 · オンライン申請写真",
+        "url": "https://www.mofa.go.jp/mofaj/toko/passport/page24_002222.html",
+        "published": "2026-08-28"
+      }
+    ],
+    "minKB": 20,
+    "maxKB": 2000,
+    "formats": [
+      "public.jpeg",
+      "public.png",
+      "com.microsoft.bmp"
+    ]
+  },
+  {
+    "id": "cnPassport",
+    "issuer": "cn",
+    "channel": "paper",
+    "width": 33,
+    "height": 48,
+    "revision": 1,
+    "checked": "2026-11-29",
+    "backgrounds": [
+      "original"
+    ],
+    "head": {
+      "min": 0.5833333333333334,
+      "max": 0.6875
+    },
+    "topMM": {
+      "min": 3,
+      "max": 5
+    },
+    "headWidthMM": {
+      "min": 15,
+      "max": 22
+    },
+    "chinMinimumMM": 7,
+    "sources": [
+      {
+        "name": "中国驻纽约总领事馆 · 护照照片要求",
+        "url": "https://newyork.china-consulate.gov.cn/zjfw/lshzhj/hzlxz/hzlxzzpyq/202312/t20231229_11214646.htm",
+        "published": "2023-12-29"
+      },
+      {
+        "name": "中国驻牙买加大使馆 · 中国领事 App 问答",
+        "url": "https://jm.china-embassy.gov.cn/chn/lsfw/hzqz/zgls/202505/t20250527_11634698.htm",
+        "published": "2025-05-27"
+      }
+    ]
+  },
+  {
+    "id": "cnVisa",
+    "issuer": "cnVisa",
+    "channel": "visa",
+    "width": 33,
+    "height": 48,
+    "revision": 1,
+    "checked": "2026-11-29",
+    "backgrounds": [
+      "original"
+    ],
+    "head": {
+      "min": 0.5833333333333334,
+      "max": 0.6875
+    },
+    "headWidthMM": {
+      "min": 21,
+      "max": 24
+    },
+    "sources": [
+      {
+        "name": "中国驻委内瑞拉大使馆 · 签证照片要求",
+        "url": "https://ve.china-embassy.gov.cn/lsyw/1002A/fuhuaqianzheng/202401/t20240106_11219314.htm",
+        "published": "2024-01-06"
+      }
+    ]
+  },
+  {
+    "id": "schengen",
+    "issuer": "de",
+    "channel": "visa",
+    "width": 35,
+    "height": 45,
+    "revision": 1,
+    "checked": "2026-11-29",
+    "backgrounds": [
+      "original"
+    ],
+    "head": {
+      "min": 0.7111111111111111,
+      "max": 0.8
+    },
+    "sources": [
+      {
+        "name": "German Missions in the UK · Visa FAQ",
+        "url": "https://uk.diplo.de/uk-en/02/visa/visa-faq/2442852"
+      },
+      {
+        "name": "German Missions in India · Schengen Visa FAQ",
+        "url": "https://india.diplo.de/in-en/service/schengen-visa-faq-2610538"
+      }
+    ]
+  },
+  {
+    "id": "jpResume",
+    "issuer": "resume",
+    "channel": "resume",
+    "width": 30,
+    "height": 40,
+    "revision": 1,
+    "checked": "2026-11-29",
+    "backgrounds": [
+      "original",
+      "white",
+      "blue",
+      "gray"
+    ],
+    "sources": [
+      {
+        "name": "厚生労働省 · 履歴書様式例",
+        "url": "https://kouseisaiyou.mhlw.go.jp/assets/pdf/basic/02.pdf"
+      },
+      {
+        "name": "大阪ハローワーク · 4×3 cm 写真",
+        "url": "https://jsite.mhlw.go.jp/osaka-hellowork/content/contents/002508814.pdf"
+      }
+    ]
+  }
+]
